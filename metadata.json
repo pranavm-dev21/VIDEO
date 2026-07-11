@@ -1,0 +1,6 @@
+{
+  "name": "VID-ED X",
+  "description": "AI-Native Universal Video Editing Platform with local and cloud AI orchestration, multi-editor adapters, professional timeline, audio enhancement, image/video generation, and MCP server integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
